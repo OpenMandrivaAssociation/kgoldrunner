@@ -33,6 +33,7 @@ BuildRequires:	cmake(KF6I18n)
 BuildRequires:	cmake(KF6KIO)
 BuildRequires:	cmake(KF6WidgetsAddons)
 BuildRequires:	cmake(KF6XmlGui)
+BuildRequires:	cmake(KF6IconThemes)
 BuildRequires:	cmake(KDEGames6)
 BuildRequires:	cmake(Phonon4Qt6)
 
