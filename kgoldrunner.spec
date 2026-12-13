@@ -14,6 +14,7 @@ Source0:	https://invent.kde.org/games/kgoldrunner/-/archive/%{gitbranch}/kgoldru
 %else
 Source0:	http://download.kde.org/%{stable}/release-service/%{version}/src/kgoldrunner-%{version}.tar.xz
 %endif
+BuildRequires:	cmake(ECM)
 BuildRequires:	cmake(Qt6Widgets)
 BuildRequires:	cmake(Qt6Core)
 BuildRequires:	cmake(Qt6Gui)
